@@ -13,3 +13,5 @@
 ### 单词查询
 
 点击浏览器右上角的![icon](./icon.png)标识，在弹出框中输入你想查询的单词或句子，然后点击翻译即可查看翻译结果。
+
+![inputing_translate](./inputing_translate.gif)
