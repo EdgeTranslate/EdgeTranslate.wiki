@@ -1,0 +1,1 @@
+[Edge Translate](https://github.com/nickyc975/EdgeTranslate)
