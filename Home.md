@@ -35,3 +35,5 @@
 * 电子邮件：[chenjinlong2016@outlook.com](mailto:chenjinlong2016@outlook.com), [f18846188605@gmail.com](mailto:f18846188605@gmail.com)
 
 * Chrome应用商店：[Edge Translate](https://chrome.google.com/webstore/detail/%E4%BE%A7%E8%BE%B9%E7%BF%BB%E8%AF%91/bocbaocobfecmglnmeaeppambideimao/reviews)
+
+* 另外，欢迎开发者们给我们提issue和PR，如果你喜欢这个项目，欢迎fork & star.
