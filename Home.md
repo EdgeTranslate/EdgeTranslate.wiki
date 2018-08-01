@@ -12,6 +12,26 @@
 
 ### 单词查询
 
-点击浏览器右上角的![icon](./icon.png)标识，在弹出框中输入你想查询的单词或句子，然后点击翻译即可查看翻译结果。
+点击浏览器右上角的![icon](./icon.png)标志，在弹出页面的输入框中输入你想查询的单词或句子，然后点击翻译即可查看翻译结果。
 
 ![inputing_translate](./inputing_translate.gif)
+
+### 固定翻译结果
+
+如果你想保持翻译结果展示栏一直显示，可以点击翻译结果展示栏右上角的图钉标志来固定展示栏，固定之后再次点击将取消固定。
+
+![keep_showing](keep_showing.gif)
+
+### 设置需要展示的翻译内容
+
+点击浏览器右上角的![icon](./icon.png)标志，在弹出页面中输入框的下方有一个向下的箭头，点击箭头即可展开设置页面。
+
+![options](./options.gif)
+
+## 问题与反馈
+
+如果你遇到任何问题或者对我们的插件有任何意见或建议，欢迎你通过以下渠道向我们反馈：
+
+* 电子邮件：[chenjinlong2016@outlook.com](mailto:chenjinlong2016@outlook.com), [f18846188605@gmail.com](mailto:f18846188605@gmail.com)
+
+* Chrome应用商店：[Edge Translate](https://chrome.google.com/webstore/detail/%E4%BE%A7%E8%BE%B9%E7%BF%BB%E8%AF%91/bocbaocobfecmglnmeaeppambideimao/reviews)
