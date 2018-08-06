@@ -8,9 +8,11 @@
 
 * 方法一：鼠标选中需要翻译的单词或句子，点击鼠标右键弹出菜单，选择 “翻译 'xxx'” 即可查看翻译结果。
 
-![selecting_translate](./selecting_translate.gif)
+![selecting_translate_1](./selecting_translate_1.gif)
 
 * 方法二：鼠标选中需要翻译的单词或句子，点击在鼠标光标附近弹出的![icon](./icon.png)标志即可翻译。
+
+![selecting_translate_2](./selecting_translate_2.gif)
 
 ### 单词查询
 
@@ -28,11 +30,13 @@
 
 点击浏览器右上角的![icon](./icon.png)标志，在弹出页面中输入框的下方有一个向下的箭头，点击箭头即可展开语言设置页面。
 
-![options](./options.gif)
+![language_setting](./language_setting.gif)
 
 ### 其他设置
 
 右键点击浏览器右上角的![icon](./icon.png)标志，在弹出选项中点击“选项”进入插件的设置页面。在这里你可以设置翻译结果中需要展示的内容以及启用和禁用划词翻译。
+
+![options](./options.gif)
 
 ## 注意事项
 
