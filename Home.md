@@ -40,11 +40,11 @@
 
 ## 注意事项
 
-* <font color=red>选词翻译方法二需要在设置中启用“划词翻译”，默认已开启；</font>
+* __选词翻译方法二需要在设置中启用“划词翻译”，默认已开启；__
 
-* <font color=red>选词翻译方法二在pdf文件中不可用；</font>
+* __选词翻译方法二在pdf文件中的实现依赖于本扩展内置的pdf文件阅读器，所以必须在本扩展的设置中启用“使用内置的pdf查看器”，默认已开启；__
 
-* <font color=red>翻译pdf文件的内容需要在设置中允许应用访问文件链接；</font>
+* __翻译pdf文件的内容需要在设置中允许应用访问文件链接；__
 
 ## 问题与反馈
 
@@ -53,5 +53,7 @@
 * 电子邮件：[chenjinlong2016@outlook.com](mailto:chenjinlong2016@outlook.com), [f18846188605@gmail.com](mailto:f18846188605@gmail.com)
 
 * Chrome应用商店：[Edge Translate](https://chrome.google.com/webstore/detail/%E4%BE%A7%E8%BE%B9%E7%BF%BB%E8%AF%91/bocbaocobfecmglnmeaeppambideimao/reviews)
+
+* Firefox附加组件商店：[Edge Translate](https://addons.mozilla.org/en-US/firefox/addon/edge_translate/reviews)
 
 * 另外，欢迎开发者们给我们提issue和PR，如果你喜欢这个项目，欢迎fork & star.
