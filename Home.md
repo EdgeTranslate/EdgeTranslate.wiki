@@ -22,11 +22,11 @@
 
 ## 使用说明
 
-[侧边翻译使用说明](./Manual.md)
+[侧边翻译使用说明](https://github.com/nickyc975/EdgeTranslate/wiki/Manual)
 
 ## 注意事项
 
-[侧边翻译注意事项](./Precautions.md)
+[侧边翻译注意事项](https://github.com/nickyc975/EdgeTranslate/wiki/Precautions)
 
 ## 问题与反馈
 
