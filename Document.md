@@ -14,7 +14,7 @@
 |   |   +-- template.js
 |   +-- options
 |   +-- popup
-|   +-- init.js
+|   +-- background.js
 |   +-- translate.js
 +-- static
 |   +-- _locales
@@ -50,8 +50,8 @@
 负责弹出界面
 包括'翻译输入框'，源语言和目标语言的选项
 
-#### init.js
-负责在插件刚安装时，初始化所有设置项的默认设定
+#### background.js
+负责在插件刚安装时，初始化所有设置项的默认设定，以及运行过程中插件各部分之间的消息转发。
 
 #### translate.js
 负责主要的翻译功能
