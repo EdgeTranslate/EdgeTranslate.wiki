@@ -26,6 +26,8 @@
 
 * 我们提供了实用的黑名单功能，你可以很方便地将正在浏览的页面添加到黑名单中以禁用该页面上的划词翻译和双击翻译，或者将正在浏览的页面从黑名单中移出以重新启用该页面上的划词翻译和双击翻译。
 
+* 我们支持了网页翻译，可以直接将整个网页翻译成你需要的语言。并且可以自由选用有道网页翻译或谷歌网页翻译，充分满足你的翻译需求。
+
 侧边翻译的诞生离不开开源社区，在侧边翻译的开发过程中，我们使用了 [Mozilla](https://github.com/mozilla) 开源的 [pdf.js](https://github.com/mozilla/pdf.js) 作为内置的PDF阅读器以支持PDF文件中的划词翻译；在遇到困难时我们也参考了 [crimx](https://github.com/crimx) 的 [saladict](https://github.com/crimx/ext-saladict) 以寻求解决方案；另外还使用了[gulp](https://github.com/gulpjs/gulp) 、[webpack](https://github.com/webpack/webpack) 等优秀的开源工具辅助开发，在此一并表示感谢。
 
 同时也感谢从0.2.0开始就使用侧边翻译并为我们提供了反馈的用户，你们为我们提供了很多非常好的意见和建议，没有你们或许就不会有现在的侧边翻译了。
