@@ -22,65 +22,49 @@
 | +-- pdf
 ```
 #### config
-
 Store the three configuration files of the webpack,
-
-+ `webpack.base.config.js` common configuration
-
-+ `webpack.dev.config.js` development environment configuration
-
-+ `webpack.prod.config.js` production environment configuration
++ webpack.base.config.js basic public configuration
++ webpack.dev.config.js development environment configuration
++ webpack.prod.config.js production environment configuration
 
 #### contents
-
-Contains two content scripts for the extension
-
-+ pdf.js is used to automatically jump to the built-in pdf reader when the pdf files are read by the browser (introduced [pdf.js](https://github.com/mozilla/pdf.js))
-
+Contains two content scripts for the plugin
++ pdf.js is used to automatically jump to the built-in pdf reader when the .pdf file is read by the browser (introduced [pdf.js] (https://github.com/mozilla/pdf.js))
 + select.js is used to implement word translation
 
 #### display
-
-Responsible for generating a sidebar in the current window to display translation results.
-In this module, We used our own simple template rendering engine, which is responsible for rendering the structured data and static pages of the translation results to generate html content for display.
-
-+ `engine.js` Simple rendering engine (render function).
-+ `tempalte.js` Store template content.
-
-+ `display.js` Use the `render()` function from `engine.js` to render the page in the sidebar. Responsible for generating the sidebar, popping up the sidebar and closing the sidebar.
+Responsible for generating a sidebar in the current window to display translation results
+In this module, I used my own simple template rendering engine, which is responsible for rendering the structured data and static pages of the translation results to generate html content for display.
++ engine.js
+ Simple rendering engine (render function)
++ tempalte.js
+ Store template content
++ display.js
+ The resulting translation result object uses the render() function to render the page in the sidebar
+ Responsible for generating the sidebar, popping the sidebar, retracting the sidebar
 
 #### options
-
-Responsible for options page of the extension.
+Responsible for setting interface
 
 #### popup
-
-Responsible for the popup page.
-Includes the input box for querying words and options for source and target languages.
+Is responsible for the popup interface
+Includes 'Translation Input Box', options for source and target languages
 
 #### background.js
-
-Responsible for initializing the default settings when the extension is installed and forwarding messages between the various parts of the extension during the runtime.
+Responsible for initializing the default settings of all settings when the plugin is installed, and forwarding messages between the various parts of the plugin during the run.
 
 #### translate.js
-
 Responsible for the main translation function
-
-+ Send translation requests.
-
-+ Process the received data and pack it up.
-
-+ Pass the translation result object to the displaying module.
++ Send a translation request
++ Process the returned data and convert it to a regular data structure
++ Pass the translation result object to the display module, and display the translation result by the display module.
 
 #### _locales
-Responsible for the internationalization of the extension.
-
-Chinese Simplified, Chinese Traditional and English are currently supported.
+Responsible for the internationalization of plugins, enabling plugins to support multiple languages
+Currently supports Chinese Simplified, Chinese Traditional, English
 
 #### icon
-
-Store icon files.
+Store icon file
 
 #### pdf
-
-Store files of [pdf.js](https://github.com/mozilla/pdf.js). They will be introduced as static files during packaging.
+Store the file [pdf.js] (https://github.com/mozilla/pdf.js) that was introduced as a static file during packaging

@@ -1,6 +1,6 @@
-## Edge Translate Instructions
+## Side translation instructions
 
-### Word Translation
+### 词词译
 
 * Method 1: Mouse select the word or sentence that needs to be translated, click the right mouse button to pop up the menu, select `Translate 'xxx'` to view the translation result.
 
@@ -18,7 +18,7 @@ If you feel that it is too much trouble to see the translation after clicking th
 
 * Double-click the word to translate immediately: Open the 'Double-click word to translate immediately' in the settings of this extension, just double-click the word you want to translate, and the translation result will be displayed immediately, no more operations are needed.
 
-* Translate immediately after wording: If you can't meet your needs by double-clicking the word, you can conEdger enabling 'Translate immediately after wording'. When enabled, the translation result will be displayed immediately regardless of the way you select the text.
+* Translate immediately after wording: If you can't meet your needs by double-clicking the word, you can consider enabling 'Translate immediately after wording'. When enabled, the translation result will be displayed immediately regardless of the way you select the text.
 
 ### Word Query
 
@@ -82,7 +82,7 @@ Right click on the ![icon](../../images/icon.png) logo in the top right corner o
 
 ### Advanced usage scenarios
 
-In order to further achieve the goal of convenient translation, we have added a number of shortcuts for Edge translation. Learn these shortcuts to turn your browser into a convenient word-searching software.
+In order to further achieve the goal of convenient translation, we have added a number of shortcuts for side translation. Learn these shortcuts to turn your browser into a convenient word-searching software.
 
 A typical usage scenario is:
 
@@ -100,4 +100,4 @@ A typical usage scenario is:
 
 3. Press `Alt + X` to fix the translation result. Press `Alt + C` to close the translation result.
 
-4. If you are not used to such a shortcut key combination, you can right-click on the ![icon](../../images/icon.png) logo in the upper right corner of the browser and click `Shortcut Key Settings in the pop-up options. `Enter the shortcut key settings page, where you can customize all the shortcut keys for the Edge translation.
+4. If you are not used to such a shortcut key combination, you can right-click on the ![icon](../../images/icon.png) logo in the upper right corner of the browser and click `Shortcut Key Settings in the pop-up options. `Enter the shortcut key settings page, where you can customize all the shortcut keys for the side translation.
