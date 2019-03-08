@@ -34,11 +34,11 @@ We are also grateful to users who have used Edge Translate since 0.2.0 and provi
 
 ## Instructions
 
-[Edge Translate instructions](./Instructions.md)
+[Edge Translate instructions](https://github.com/nickyc975/EdgeTranslate/wiki/Manual)
 
 ## Precautions
 
-[Edge Translate precautions](./Precautions.md)
+[Edge Translate precautions](https://github.com/nickyc975/EdgeTranslate/wiki/Precautions)
 
 ## Questions and Feedback
 

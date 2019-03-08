@@ -12,4 +12,4 @@
 
 ### 图一：允许侧边翻译访问文件链接
 
-![grant_access](../../images/grant_access.gif)
+![grant_access](./grant_access.gif)
