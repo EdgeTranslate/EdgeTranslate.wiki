@@ -6,6 +6,9 @@
 
 ### 当你遇到问题时请先查看[侧边翻译Q&A](https://github.com/EdgeTranslate/EdgeTranslate/blob/master/docs/wiki/zh_CN/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9.md)！！！
 
+###在悬浮模式和贴边模式之间转换
+![floating_fixed_switch](../../images/floating_fixed_switch.gif)
+
 # 查看繁體中文版文檔：[側邊翻譯文檔](https://github.com/EdgeTranslate/EdgeTranslate/blob/master/docs/wiki/zh_TW/%E6%8F%92%E4%BB%B6%E4%BB%8B%E7%B4%B9.md)
 
 ### 安裝或更新後請刷新需要翻譯的頁面！！！
